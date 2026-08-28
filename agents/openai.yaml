@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plate-Lock VFX Prompt KO"
+  short_description: "원본을 잠그고 지정한 VFX만 설계합니다"
+  default_prompt: "Use $plate-lock-vfx-prompt-ko to turn my source-video edit request into a plate-preserving VFX prompt."
